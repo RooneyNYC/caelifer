@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Caelifer</title>
+<meta name="description" content="Caelifer – persönlicher KI-Desktop-Assistent für Windows und Linux. Kostenloses Hobbyprojekt.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+<a class="marke" href="index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#4fc3f7" stroke-width="3"><circle cx="32" cy="32" r="27" opacity=".35"/><ellipse cx="32" cy="32" rx="27" ry="10" transform="rotate(-20 32 32)"/><circle cx="32" cy="32" r="7" fill="#4fc3f7" stroke="none"/></svg>
+Caelifer</a>
+<div><nav><a href="index.html">Start</a><a href="datenschutz.html" aria-current="page">Datenschutz</a></nav>
+<div class="sprache"><b>Deutsch</b> | <a href="privacy.html" hreflang="en">English</a></div></div>
+</header>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="unter">Stand: 23. Dezember 2026</p>
+<h2>Kurz gesagt</h2>
+<p class="hinweis">Caelifer läuft auf deinem eigenen PC. Das Projekt betreibt keine Server, sammelt keine Nutzungsdaten und zeigt keine Werbung. Daten fließen nur direkt zwischen deinem PC und den Diensten, die du selbst einrichtest – zum Beispiel deinem Kalender oder deinem KI-Anbieter.</p>
+<h2>Verantwortlich und Kontakt</h2>
+<p>Daniel Gerking<br>E-Mail: <a href="mailto:caelifer.support@gmail.com">caelifer.support@gmail.com</a></p>
+<h2>Welche Daten Caelifer verarbeitet</h2>
+<p>Caelifer speichert deine Einstellungen, Widgets, Aufgaben, Notizen und Verbindungen nur lokal auf deinem PC. Anmeldedaten wie Zugangstoken, API-Schlüssel oder App-Passwörter werden verschlüsselt mit dem Schlüsselspeicher deines Betriebssystems abgelegt (unter Windows DPAPI, unter Linux GNOME-Schlüsselbund oder KWallet). Nichts davon wird an den Entwickler oder an Server des Projekts übertragen – es gibt keine.</p>
+<h2>Google-Nutzerdaten (Google Kalender)</h2>
+<h3>Welche Daten</h3>
+<p>Wenn du Google Kalender verbindest, meldest du dich über Google an und erteilst Caelifer die Berechtigung <code>https://www.googleapis.com/auth/calendar.events</code>. Außerdem fragt Caelifer bei der Anmeldung deine E-Mail-Adresse ab (<code>openid</code>, <code>email</code>), um das verbundene Konto in der App anzuzeigen.</p>
+<h3>Wofür</h3>
+<p>Caelifer nutzt diese Daten ausschließlich, um deine Termine in der App anzuzeigen, dich an Termine zu erinnern, sie in dein Briefing aufzunehmen und auf deinen ausdrücklichen Wunsch Termine anzulegen, zu ändern oder zu löschen.</p>
+<h3>Speicherung</h3>
+<p>Das Zugangstoken von Google wird nur verschlüsselt auf deinem PC gespeichert. Termine werden direkt zwischen deinem PC und Google übertragen und nur lokal zwischengespeichert. Der Entwickler erhält keine deiner Daten.</p>
+<h3>Weitergabe</h3>
+<p>Google-Nutzerdaten werden nicht verkauft, nicht für Werbung genutzt und nicht an Dritte weitergegeben. Einzige Ausnahme: Wenn du deinen KI-Assistenten in Caelifer nach deinen Terminen fragst, dir ein Briefing erstellen lässt oder ihn bittest, Termine zu bearbeiten, gehen die dafür nötigen Termindaten an den KI-Anbieter, den du selbst ausgewählt und eingerichtet hast. Das geschieht nur auf deine Anfrage, damit der Assistent sie beantworten kann. Für diese Verarbeitung gelten die Datenschutzbestimmungen deines KI-Anbieters. Wenn du stattdessen Ollama auf deinem eigenen PC nutzt, verlassen die Daten deinen PC nicht.</p>
+<p>Die Nutzung und Weitergabe von Informationen, die Caelifer über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“). Caelifer verwendet Google-Nutzerdaten nicht, um allgemeine KI- oder Machine-Learning-Modelle zu entwickeln, zu verbessern oder zu trainieren.</p>
+<h3>Zugriff widerrufen und Daten löschen</h3>
+<p>Du kannst die Verbindung jederzeit in Caelifer unter „Einstellungen → Konten und Verbindungen“ trennen. Dabei wird das gespeicherte Token auf deinem PC gelöscht und der Zugriff auch bei Google widerrufen. Zusätzlich kannst du den Zugriff in deinem Google-Konto unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Wenn du Caelifer deinstallierst und den Datenordner löschst, sind alle lokal gespeicherten Daten entfernt.</p>
+<h2>Andere Kalender</h2>
+<p>Für Outlook/Microsoft, Apple iCloud, Nextcloud und andere CalDAV-Kalender gilt dasselbe: Die Verbindung läuft direkt zwischen deinem PC und dem jeweiligen Anbieter, Zugangsdaten werden nur verschlüsselt auf deinem PC gespeichert.</p>
+<h2>KI-Anbieter</h2>
+<p>Was du deinem Assistenten schreibst, wird an den KI-Anbieter gesendet, den du gewählt hast (zum Beispiel Anthropic, OpenAI, Google, Mistral oder Ollama), damit er antworten kann. Für diese Verarbeitung gelten die Bedingungen deines Anbieters.</p>
+<h2>Weitere Internetverbindungen</h2>
+<p>Für das Wetter-Widget fragt Caelifer Wetterdaten bei Open-Meteo oder Bright Sky ab. Dabei wird der Ort übertragen, den du für das Wetter eingestellt hast. Optionale Pakete, die du selbst installierst, können weitere Dienste abfragen. Caelifer zeigt dir in den Einstellungen unter „Datenschutz“, mit welchen Diensten es verbunden ist.</p>
+<h2>Diese Webseite</h2>
+<p>Diese Webseite wird von GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse. Details stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die Webseite selbst setzt keine Cookies und nutzt keine Analysewerkzeuge.</p>
+<h2>Deine Rechte</h2>
+<p>Da der Entwickler keine personenbezogenen Daten von dir speichert, liegen alle Daten bei dir auf deinem PC und bei den Diensten, die du nutzt. Bei Fragen erreichst du mich unter <a href="mailto:caelifer.support@gmail.com">caelifer.support@gmail.com</a>.</p>
+<h2>Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird das aktualisierte Datum oben angegeben.</p>
+
+</main>
+<footer>
+<hr class="trenner">
+<p>Caelifer · Ein kostenloses Hobbyprojekt von Daniel Gerking · <a href="mailto:caelifer.support@gmail.com">caelifer.support@gmail.com</a> · <a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+</body>
+</html>
